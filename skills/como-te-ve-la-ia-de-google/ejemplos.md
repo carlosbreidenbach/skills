@@ -13,8 +13,8 @@ Google puede entrar y se entiende qué hacen. Falta hacer la prueba de las pregu
 | Qué revisé | Cómo está | Qué vi |
 |---|---|---|
 | Google puede entrar | Bien | Las tres páginas abren y ninguna tiene `noindex` ni `nosnippet` |
-| Se entiende qué hacen | Bien | El título dice «Diseño de páginas web, branding y apps» |
-| Se entiende dónde | Por mejorar | El título de la página principal no menciona ningún país |
+| Se entiende qué hacen | Bien | El título decía «Diseño de páginas web, branding y apps» |
+| Se entiende dónde | Por mejorar | El título de la página principal no mencionaba ningún país |
 | Contestan cuánto cuesta | Bien | Hay una página de precios con cada plan |
 | Search Console | No lo pude revisar | Hace falta entrar con la cuenta del negocio |
 | Perfil de Google | No lo pude revisar | No nos dieron un enlace, y atienden solo por internet |
@@ -34,6 +34,10 @@ Google puede entrar y se entiende qué hacen. Falta hacer la prueba de las pregu
 - **Texto para copiar:** Páginas web, marcas y apps en Venezuela | Breid Digital
 - **Quién lo puede hacer:** quien maneja la página.
 - **Cuánto trabajo es:** poco.
+
+## Lo que hicimos después
+
+Cambiamos el título ese mismo día, con el texto que propuso la skill. Todavía no sabemos si ayuda. Para eso hay que repetir las seis preguntas en un mes.
 
 ## Qué revisamos antes de usarlo
 

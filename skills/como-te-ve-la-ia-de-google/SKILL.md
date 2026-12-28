@@ -4,7 +4,7 @@ description: Revisa si la inteligencia artificial de Google puede encontrar, ent
 license: MIT
 metadata:
   author: Breid Digital
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-28"
 ---
 
