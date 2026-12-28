@@ -1,0 +1,17 @@
+{
+  "name": "breid-digital",
+  "owner": { "name": "Breid Digital" },
+  "metadata": {
+    "description": "Skills de IA en español para negocios pequeños",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "skills-para-negocios",
+      "description": "Skills en español para crear contenido y atender mejor a tus clientes",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/ideas-para-instagram"]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# Skills de IA para tu negocio
+
+Skills gratis y en español, hechas por [Breid Digital](https://breiddigital.com). Cada una le enseña a tu IA a hacer una tarea concreta de tu negocio.
+
+## Las skills
+
+| Skill | Qué hace |
+|---|---|
+| [ideas-para-instagram](skills/ideas-para-instagram/SKILL.md) | Un calendario de publicaciones para tu negocio, con los textos de la primera semana listos |
+
+## Cómo usarlas
+
+**Si no programas:** entra en [breiddigital.com/skills](https://breiddigital.com/skills). Ahí están los pasos para Gemini, Claude y otras IA.
+
+**Con cualquier IA:** abre el archivo `SKILL.md`, copia todo y pégalo en un chat nuevo.
+
+**Con Codex, Cursor, Claude Code y otros agentes:**
+
+```
+npx skills add carlosbreidenbach/skills --skill ideas-para-instagram
+```
+
+**Como plugin de Claude Code:**
+
+```
+/plugin marketplace add carlosbreidenbach/skills
+/plugin install skills-para-negocios@breid-digital
+```
+
+## Antes de publicar lo que te dé la IA
+
+Revisa los datos, los precios y los nombres. La IA hace el borrador y tú decides.
+
+## Licencia
+
+[MIT](LICENSE). Puedes usarlas, cambiarlas y compartirlas, también en tu trabajo. Solo conserva el aviso de licencia.
