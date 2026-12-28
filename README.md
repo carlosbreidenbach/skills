@@ -10,6 +10,7 @@ Skills gratis y en español, hechas por [Breid Digital](https://breiddigital.com
 | [respuestas-de-whatsapp](skills/respuestas-de-whatsapp/SKILL.md) | Mensajes listos para precios, dudas, reclamos y clientes que dejaron de escribir |
 | [la-voz-de-tu-marca](skills/la-voz-de-tu-marca/SKILL.md) | Una ficha con la forma de hablar de tu negocio, para usarla en cualquier IA |
 | [prepara-tu-pagina-web](skills/prepara-tu-pagina-web/SKILL.md) | Secciones, textos y fotos en orden antes de hacer tu página web |
+| [como-te-ve-la-ia-de-google](skills/como-te-ve-la-ia-de-google/SKILL.md) | Revisa si la IA de Google encuentra y entiende tu negocio, y te da los arreglos escritos |
 
 ## Cómo usarlas
 
