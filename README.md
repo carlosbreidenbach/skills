@@ -18,7 +18,13 @@ Skills gratis y en español, hechas por [Breid Digital](https://breiddigital.com
 
 **Con cualquier IA:** abre el archivo `SKILL.md`, copia todo y pégalo en un chat nuevo.
 
-**Con Codex, Cursor, Claude Code y otros agentes:**
+**Con Claude Code, Codex, Cursor y otros agentes:** pega este mensaje y cambia el final por la skill que quieras.
+
+```
+Instala esta skill en tu carpeta de skills y avísame cuando esté lista: https://github.com/carlosbreidenbach/skills/tree/main/skills/ideas-para-instagram
+```
+
+**Con un comando:**
 
 ```
 npx skills add carlosbreidenbach/skills --skill ideas-para-instagram
