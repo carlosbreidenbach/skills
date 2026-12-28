@@ -7,6 +7,9 @@ Skills gratis y en español, hechas por [Breid Digital](https://breiddigital.com
 | Skill | Qué hace |
 |---|---|
 | [ideas-para-instagram](skills/ideas-para-instagram/SKILL.md) | Un calendario de publicaciones para tu negocio, con los textos de la primera semana listos |
+| [respuestas-de-whatsapp](skills/respuestas-de-whatsapp/SKILL.md) | Mensajes listos para precios, dudas, reclamos y clientes que dejaron de escribir |
+| [la-voz-de-tu-marca](skills/la-voz-de-tu-marca/SKILL.md) | Una ficha con la forma de hablar de tu negocio, para usarla en cualquier IA |
+| [prepara-tu-pagina-web](skills/prepara-tu-pagina-web/SKILL.md) | Secciones, textos y fotos en orden antes de hacer tu página web |
 
 ## Cómo usarlas
 
